@@ -3,11 +3,275 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>V M RUPASHREE - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .resume-container {
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .contact {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .contact a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: opacity 0.3s;
+        }
+        .contact a:hover {
+            opacity: 0.7;
+        }
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .main-content {
+            flex: 2;
+            padding: 30px;
+        }
+        .sidebar {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 30px;
+            border-left: 1px solid #e9ecef;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #495057;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+        .section h2 i {
+            margin-right: 10px;
+            color: #667eea;
+        }
+        .education-item, .project, .certification, .achievement, .profile {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+        .project h3, .certification h3 {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: #495057;
+        }
+        .project ul, .certification ul {
+            margin-left: 20px;
+        }
+        .project li, .certification li {
+            margin-bottom: 5px;
+            position: relative;
+            padding-left: 15px;
+        }
+        .project li:before, .certification li:before {
+            content: "•";
+            color: #667eea;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .skill-group {
+            margin-bottom: 15px;
+        }
+        .skill-group strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #495057;
+        }
+        .skill-group span {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            margin: 2px 4px 2px 0;
+            font-size: 0.9em;
+        }
+        .sidebar .section h2 {
+            border-bottom-color: #6c757d;
+        }
+        .sidebar .section h2 i {
+            color: #6c757d;
+        }
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            .sidebar {
+                border-left: none;
+                border-top: 1px solid #e9ecef;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+            .main-content, .sidebar {
+                padding: 20px;
+            }
+        }
+    </style>
 </head>
 <body>
+    <div class="resume-container">
+        <header>
+            <h1>V M RUPASHREE</h1>
+            <div class="contact">
+                <i class="fas fa-phone"></i> 9342437278 |
+                <i class="fas fa-envelope"></i> rupashree.vm2024aiml@sece.ac.in |
+                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </header>
 
-    <title>portfolio</title>
-    <h2>HelIlo Rupa</h2>
+        <div class="content">
+            <div class="main-content">
+                <section class="section">
+                    <h2><i class="fas fa-graduation-cap"></i> EDUCATION</h2>
+                    <div class="education-item">
+                        <strong>B.E CSE(AIML) - Sri Eshwar College of Engineering</strong><br>
+                        CGPA: 8.07 (up to 2nd Sem) | 2024-2028
+                    </div>
+                    <div class="education-item">
+                        <strong>HSC - Cheran Vidhyalaya Matric Higher Secondary School</strong><br>
+                        89.06% | 2022-2024
+                    </div>
+                    <div class="education-item">
+                        <strong>SSLC - Cheran Vidhyalaya Matric Higher Secondary School</strong><br>
+                        89.16% | 2021-2022
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2><i class="fas fa-project-diagram"></i> PROJECTS</h2>
+                    <div class="project">
+                        <h3>E-Commerce Website Project – Shopaholic's Heaven | 2024</h3>
+                        <ul>
+                            <li>Developed a fully responsive fashion e-commerce platform using HTML, CSS, and JavaScript</li>
+                            <li>Features: product catalogs, intuitive navigation, shopping cart functionality, and mobile optimization</li>
+                            <li>Created a user-friendly and interactive interface to deliver an enhanced online shopping experience</li>
+                            <li>Focused on customer engagement, sales growth, inventory management, and data-driven marketing strategies</li>
+                        </ul>
+                    </div>
+                    <div class="project">
+                        <h3>AI Tutor – Socratic Learning Platform | 2025</h3>
+                        <ul>
+                            <li>Built an AI-powered tutoring system based on the Socratic method to promote critical thinking and personalized STEM learning</li>
+                            <li>Integrated NLP-driven interactive dialogues to guide students in exploring concepts instead of giving direct answers</li>
+                            <li>Designed adaptive questioning strategies that adjust to student responses, enhancing engagement and learning outcomes</li>
+                        </ul>
+                    </div>
+                    <div class="project">
+                        <h3>Advanced Personal Finance Chatbot | 2025</h3>
+                        <ul>
+                            <li>Built an AI-powered personal finance chatbot to assist users with budgeting, expense tracking, and savings planning</li>
+                            <li>Integrated NLP-driven conversational logic to understand user queries and deliver relevant financial insights</li>
+                            <li>Designed interactive guidance strategies to help users make informed financial decisions, improving usability and engagement</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2><i class="fas fa-trophy"></i> ACHIEVEMENTS</h2>
+                    <div class="achievement">
+                        <i class="fas fa-medal"></i> Participated in SELFIE Hackathon | 2025
+                    </div>
+                    <div class="achievement">
+                        <i class="fas fa-award"></i> Participated in FRESHATHON | 2025
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2><i class="fas fa-code"></i> CODING PROFILES</h2>
+                    <div class="profile">
+                        <strong>Skill Rack:</strong> Solved 900+ problems | Received 8 certificates | 2025
+                    </div>
+                    <div class="profile">
+                        <strong>Leetcode:</strong> Solved 50+ problems | Global rank: 24,09,365 | <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Link</a> | 2025
+                    </div>
+                </section>
+            </div>
+
+            <div class="sidebar">
+                <section class="section">
+                    <h2><i class="fas fa-certificate"></i> CERTIFICATIONS</h2>
+                    <div class="certification">
+                        <ul>
+                            <li>Introduction to C++ | Solo Learn | 2024</li>
+                            <li>Mastering Data Structures using C and C++ | Udemy</li>
+                            <li>C For Beginners | Great Learning</li>
+                            <li>Full Stack-Fundamentals | Simplilearn</li>
+                            <li>Intro to Python | GUVI</li>
+                            <li>Completion of C Training | IIT BOMBAY</li>
+                            <li>Completion of CPP Training | IIT BOMBAY</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2><i class="fas fa-tools"></i> SKILLS</h2>
+                    <div class="skill-group">
+                        <strong>Languages</strong>
+                        <span>C</span><span>C++</span><span>Java</span><span>Python</span>
+                    </div>
+                    <div class="skill-group">
+                        <strong>Core Concepts</strong>
+                        <span>DSA</span><span>DBMS</span><span>OOP</span>
+                    </div>
+                    <div class="skill-group">
+                        <strong>Web Technologies</strong>
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+                    </div>
+                    <div class="skill-group">
+                        <strong>Database</strong>
+                        <span>MySQL</span><span>MongoDB</span>
+                    </div>
+                    <div class="skill-group">
+                        <strong>Tools</strong>
+                        <span>Canva</span><span>VSCode</span><span>Eclipse</span><span>GitHub</span><span>Git</span>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+        </div>
+    </div>
 </body>
 </html>
