@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="25" y1="18" x2="620" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15142D"/>
+      <stop offset="1" stop-color="#182C3D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="186" y1="93" x2="477" y2="233" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#32E6D0"/>
+    </linearGradient>
+    <filter id="glow" x="257" y="46" width="216" height="216" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <rect width="640" height="300" rx="18" fill="url(#background)"/>
+  <circle cx="365" cy="154" r="79" fill="#35E3D0" fill-opacity=".26" filter="url(#glow)"/>
+  <path d="M0 245C120 196 184 307 318 244c112-53 193-36 322-94v150H0v-55Z" fill="#20284A" fill-opacity=".72"/>
+  <text x="34" y="48" fill="#AEB8CD" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2">SOCRATIC LEARNING</text>
+  <rect x="34" y="80" width="270" height="155" rx="16" fill="#20213B" stroke="#FFFFFF" stroke-opacity=".13"/>
+  <circle cx="59" cy="108" r="6" fill="#A78BFA"/>
+  <text x="76" y="113" fill="#D9D5F2" font-family="Segoe UI,Arial,sans-serif" font-size="12">LEARNING GUIDE</text>
+  <text x="55" y="155" fill="#F7F6FF" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">What makes a model</text>
+  <text x="55" y="180" fill="#F7F6FF" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">generalize well?</text>
+  <rect x="55" y="199" width="151" height="20" rx="10" fill="#A78BFA" fill-opacity=".16"/>
+  <text x="66" y="213" fill="#C5B6FF" font-family="Segoe UI,Arial,sans-serif" font-size="10">Explore with a follow-up</text>
+  <circle cx="430" cy="141" r="59" fill="#1B2F3D" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="430" cy="141" r="39" fill="#1A3941" stroke="#32E6D0" stroke-opacity=".4"/>
+  <path d="M430 112v5m0 48v5m29-29h-5m-48 0h-5m50.5-20.5-3.5 3.5m-34 34-3.5 3.5m41 0-3.5-3.5m-34-34-3.5-3.5" stroke="#65F1DC" stroke-linecap="round" stroke-width="2"/>
+  <circle cx="430" cy="141" r="9" fill="#A78BFA"/>
+  <path d="M481 113h54m-22 0 22 28h-49" stroke="#A78BFA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <circle cx="535" cy="113" r="5" fill="#32E6D0"/>
+  <circle cx="535" cy="141" r="5" fill="#A78BFA"/>
+</svg>
